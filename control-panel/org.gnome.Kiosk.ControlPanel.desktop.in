@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Kiosk Control Panel
+Comment=Overlay control panel for kiosk system management
+Exec=@bindir@/gnome-kiosk-control-panel
+Icon=preferences-system
+Terminal=false
+Type=Application
+StartupNotify=true
+Categories=Settings;System;
+Keywords=kiosk;control;restart;reboot;shutdown;
+OnlyShowIn=GNOME-Kiosk;

@@ -27,3 +27,9 @@ option('notification-daemon',
   value: false,
   description: 'Build notification daemon'
 )
+
+option('control-panel',
+  type: 'boolean',
+  value: false,
+  description: 'Build kiosk control panel'
+)
